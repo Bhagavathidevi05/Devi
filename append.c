@@ -1,0 +1,11 @@
+#include<stdio.h>
+#include<string.h>
+int main(){
+    FILE *fp;
+    char s[100];
+    char c;
+    fp=fopen("text.text","a");
+    fputs("hi i'm c,c++",fp);
+    fclose(fp);
+
+}
